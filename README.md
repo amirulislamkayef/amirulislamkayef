@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="./ChatGPT Image Oct 7, 2026, 11_54_17 PM.png" width="100%" />
+<img width="2056" height="765" alt="Dark Full Stack Developer Banner" src="https://github.com/user-attachments/assets/ba3c0125-1415-4050-be26-257826fbb49a" />
 </div>
+
+
 
 # 💫 About Me:
 💻 Currently focused on Full-Stack Web Development<br>⚛️ Working with React.js & Next.js<br>🟦 Using TypeScript to write safer and more maintainable code<br>🎨 Building responsive interfaces with CSS & Tailwind CSS<br>🧠 Strengthening my JavaScript fundamentals and problem-solving skills<br>🔄 Practicing API integration, data fetching, state management, and reusable components<br>🗄️ Exploring JSON Server, REST APIs, databases, and SQL<br>🛠️ Using Git & GitHub for version control and project management<br>📚 Continuously learning by building projects and solving programming challenges
